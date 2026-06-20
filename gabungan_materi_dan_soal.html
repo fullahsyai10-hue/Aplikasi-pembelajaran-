@@ -1,0 +1,1646 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Interaktif Fikih Thaharah</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow-x: hidden;
+            background: #f0fdf4;
+        }
+
+        .slide {
+            display: none;
+            min-height: 100vh;
+            padding: 40px;
+            box-sizing: border-box;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            animation: fadeSlide 0.7s;
+        }
+
+        .active {
+            display: block;
+        }
+
+        @keyframes fadeSlide {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .slide:nth-child(1) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1497294815431-9365093b7331?q=80&w=1600');
+        }
+        .slide:nth-child(2) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1564769662533-4f00a87b4056?q=80&w=1600');
+        }
+        .slide:nth-child(3) {
+            background: linear-gradient(rgba(4, 47, 46, 0.56), rgba(22, 101, 52, 0.56)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600');
+        }
+        .slide:nth-child(4) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1589308078059-be1415eab4c3?q=80&w=1600');
+        }
+        .slide:nth-child(5) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1523362628745-0c100150b504?q=80&w=1600');
+        }
+        .slide:nth-child(6) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1486915309851-b0cc1f8a0084?q=80&w=1600');
+        }
+        .slide:nth-child(7) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1600');
+        }
+        .slide:nth-child(8) {
+            background: linear-gradient(rgba(4, 47, 46, 0.58), rgba(20, 83, 45, 0.58)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600');
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+            transition: 0.4s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        h1, h2, h3 {
+            color: #15803d;
+        }
+
+        p, li {
+            font-size: 18px;
+            line-height: 1.9;
+            color: #333;
+        }
+
+        .cloud-box {
+            background: #ecfeff;
+            padding: 25px;
+            border-radius: 28px;
+            margin: 20px 0;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+            transition: 0.4s;
+        }
+
+        .cloud-box:hover {
+            transform: scale(1.02);
+        }
+
+        .circle-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 25px;
+        }
+
+        .circle-item {
+            width: 170px;
+            height: 170px;
+            background: #bbf7d0;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            box-sizing: border-box;
+            transition: 0.4s;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        .circle-item:hover {
+            transform: scale(1.08) rotate(4deg);
+            background: #86efac;
+        }
+
+        .info-box {
+            margin-top: 30px;
+            background: #f0fdf4;
+            padding: 25px;
+            border-left: 8px solid #16a34a;
+            border-radius: 18px;
+            animation: fadeInfo 0.5s;
+        }
+
+        @keyframes fadeInfo {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .objective-list {
+            display: grid;
+            gap: 18px;
+            margin-top: 28px;
+        }
+
+        .objective-item {
+            display: grid;
+            grid-template-columns: 58px 1fr;
+            gap: 18px;
+            align-items: start;
+            background: #f0fdf4;
+            border-left: 8px solid #16a34a;
+            border-radius: 18px;
+            padding: 22px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .objective-icon {
+            width: 58px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #bbf7d0;
+            border-radius: 50%;
+            font-size: 28px;
+        }
+
+        .objective-item h3 {
+            margin: 0 0 8px;
+        }
+
+        .objective-item p {
+            margin: 0;
+        }
+
+        .definition-panel {
+            display: grid;
+            gap: 18px;
+            margin: 24px 0 28px;
+        }
+
+        .definition-box {
+            background: #f0fdf4;
+            border-left: 8px solid #16a34a;
+            border-radius: 18px;
+            padding: 22px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .definition-box h3 {
+            margin-top: 0;
+        }
+
+        .definition-box p {
+            margin-bottom: 10px;
+        }
+
+        .example-chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .example-chip {
+            background: #bbf7d0;
+            color: #14532d;
+            border-radius: 999px;
+            padding: 10px 16px;
+            font-weight: bold;
+        }
+
+        .quote-box {
+            background: #ecfeff;
+            border-radius: 18px;
+            padding: 20px;
+            margin-top: 14px;
+        }
+
+        .arabic-text {
+            direction: rtl;
+            text-align: center;
+            font-size: 28px;
+            line-height: 2;
+            color: #14532d;
+            font-weight: bold;
+        }
+
+        .source-text {
+            color: #166534;
+            font-weight: bold;
+        }
+
+        .visual-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+            gap: 16px;
+            margin: 22px 0 8px;
+        }
+
+        .visual-card {
+            background: linear-gradient(180deg, #ecfeff, #f0fdf4);
+            border: 2px solid #bbf7d0;
+            border-radius: 18px;
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .visual-icon {
+            width: 86px;
+            height: 86px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            border-radius: 50%;
+            background: #dcfce7;
+            font-size: 42px;
+        }
+
+        .visual-card h3 {
+            margin: 0 0 6px;
+            font-size: 18px;
+        }
+
+        .visual-card p {
+            margin: 0;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        .next-slide {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .next-btn {
+            display: inline-block;
+            background: #15803d;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 40px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.4s;
+            margin: 10px;
+            user-select: none;
+        }
+
+        .next-btn:hover {
+            transform: scale(1.06);
+            background: #166534;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .material-img {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 0 auto 20px;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 700px) {
+            .slide {
+                padding: 24px 16px;
+                background-attachment: scroll;
+            }
+
+            .card {
+                padding: 22px;
+                border-radius: 18px;
+            }
+
+            .circle-item {
+                width: 132px;
+                height: 132px;
+                font-size: 15px;
+            }
+
+            .objective-item {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .objective-icon {
+                margin: auto;
+            }
+
+            .arabic-text {
+                font-size: 23px;
+            }
+
+            p, li {
+                font-size: 16px;
+            }
+
+            .next-btn {
+                width: calc(100% - 20px);
+                box-sizing: border-box;
+            }
+        }
+    </style>
+<style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0fdf4;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .quiz-container {
+            background: rgba(255, 255, 255, 0.95);
+            max-width: 700px;
+            width: 100%;
+            padding: 35px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(21, 128, 61, 0.15);
+            border: 2px solid #bbf7d0;
+        }
+
+        h1 {
+            color: #15803d;
+            text-align: center;
+            margin-top: 0;
+            font-size: 26px;
+        }
+
+        h2 {
+            color: #166534;
+            font-size: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        /* Form Style */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: bold;
+            color: #14532d;
+            margin-bottom: 8px;
+            font-size: 16px;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #cbd5e1;
+            border-radius: 12px;
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: all 0.3s ease;
+            background-color: white;
+        }
+
+        .form-group select {
+            cursor: pointer;
+            appearance: none;
+            background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2315803d' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+            background-repeat: no-repeat;
+            background-position: right 14px center;
+            background-size: 16px;
+            padding-right: 40px;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            border-color: #16a34a;
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.15);
+        }
+
+        .start-btn {
+            width: 100%;
+            background: #15803d;
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 14px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 10px;
+        }
+
+        .start-btn:hover {
+            background: #166534;
+            transform: scale(1.02);
+        }
+
+        /* Quiz Style */
+        .progress-container {
+            width: 100%;
+            background: #e2e8f0;
+            height: 10px;
+            border-radius: 999px;
+            margin-bottom: 25px;
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: #16a34a;
+            width: 0%;
+            transition: width 0.4s ease;
+        }
+
+        .question-box {
+            margin-bottom: 25px;
+        }
+
+        .question-text {
+            font-size: 19px;
+            font-weight: bold;
+            line-height: 1.5;
+            color: #14532d;
+            margin-bottom: 20px;
+        }
+
+        .options-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .option-btn {
+            background: #f9fafb;
+            border: 2px solid #e5e7eb;
+            padding: 16px;
+            border-radius: 14px;
+            font-size: 16px;
+            text-align: left;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-weight: 500;
+        }
+
+        .option-btn:hover:not([disabled]) {
+            background: #ecfeff;
+            border-color: #0ea5e9;
+            transform: translateX(4px);
+        }
+
+        .option-btn.correct {
+            background: #dcfce7 !important;
+            border-color: #16a34a !important;
+            color: #14532d;
+            font-weight: bold;
+        }
+
+        .option-btn.wrong {
+            background: #fee2e2 !important;
+            border-color: #ef4444 !important;
+            color: #7f1d1d;
+        }
+
+        .footer {
+            margin-top: 25px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .score-badge {
+            background: #dcfce7;
+            color: #15803d;
+            padding: 6px 16px;
+            border-radius: 999px;
+            font-weight: bold;
+        }
+
+        .next-btn {
+            background: #15803d;
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 40px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .next-btn:hover {
+            background: #166534;
+            transform: scale(1.04);
+        }
+
+        .next-btn:disabled {
+            background: #cbd5e1;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        /* Result Style */
+        .result-box {
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        .student-info-badge {
+            background: #ecfeff;
+            border: 2px solid #a5f3fc;
+            padding: 12px;
+            border-radius: 14px;
+            display: inline-block;
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #0369a1;
+            font-weight: bold;
+        }
+
+        .result-score {
+            font-size: 64px;
+            font-weight: bold;
+            color: #16a34a;
+            margin: 20px 0;
+        }
+
+        .restart-btn {
+            background: #0284c7;
+            color: white;
+            border: none;
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .restart-btn:hover {
+            background: #0369a1;
+        }
+
+        .hide {
+            display: none;
+        }
+    
+</style>
+</head>
+<body>
+    <div class="slide active">
+        <div class="card center">
+            <h1>📚 Materi Fikih Thaharah</h1>
+            <h2>Materi Interaktif Untuk Siswa MTs</h2>
+            <div class="cloud-box">
+                <p>Pelajari materi thaharah atau bersuci dari najis dan hadats dengan cara interaktif. Klik tombol di bawah untuk memulai pembelajaran.</p>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="nextSlide()">🚀 Mulai Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card">
+            <h1 class="center">🎯 Tujuan Pembelajaran Thaharah</h1>
+            <div class="cloud-box">
+                <p>Setelah mempelajari materi thaharah, siswa diharapkan mampu memahami ketentuan bersuci dari najis dan hadats sesuai fikih MTs.</p>
+            </div>
+            <div class="objective-list">
+                <div class="objective-item">
+                    <div class="objective-icon">📖</div>
+                    <div>
+                        <h3>Memahami Dasar Thaharah</h3>
+                        <p>Siswa mampu menjelaskan pengertian thaharah, dalil tentang bersuci, serta contoh pelaksanaan thaharah dalam kehidupan sehari-hari.</p>
+                    </div>
+                </div>
+                <div class="objective-item">
+                    <div class="objective-icon">🧼</div>
+                    <div>
+                        <h3>Mengenal Alat Bersuci dan Najis</h3>
+                        <p>Siswa mampu membedakan air, benda padat, dan debu suci sebagai alat bersuci, serta menjelaskan macam-macam najis dan cara mensucikannya.</p>
+                    </div>
+                </div>
+                <div class="objective-item">
+                    <div class="objective-icon">🚿</div>
+                    <div>
+                        <h3>Mempraktikkan Bersuci dari Hadats</h3>
+                        <p>Siswa mampu menjelaskan hadats kecil dan hadats besar, serta mempraktikkan wudhu, mandi besar, dan tayamum sesuai ketentuan fikih.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="nextSlide()">➡️ Lanjut Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card">
+            <h2>📖 Pengertian Thaharah</h2>
+            <div class="definition-panel">
+                <div class="definition-box">
+                    <h3>Makna Thaharah</h3>
+                    <p>Thaharah berarti bersuci dari najis dan hadats dengan cara-cara yang telah diatur oleh syariat Islam melalui ilmu fikih.</p>
+                    <p>Thaharah mencakup bersuci dari najis pada badan, pakaian, dan tempat, serta bersuci dari hadats kecil dan hadats besar.</p>
+                    <strong>Contoh pelaksanaan thaharah:</strong>
+                    <div class="example-chips">
+                        <span class="example-chip">Wudhu</span>
+                        <span class="example-chip">Mandi besar</span>
+                        <span class="example-chip">Tayamum</span>
+                        <span class="example-chip">Mensucikan najis</span>
+                    </div>
+                </div>
+
+                <div class="definition-box">
+                    <h3>Dalil Al-Qur'an</h3>
+                    <p class="source-text">QS. Al-Baqarah: 222</p>
+                    <div class="quote-box">
+                        <p class="arabic-text">إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ</p>
+                        <p><strong>Artinya:</strong> “Sesungguhnya Allah menyukai orang-orang yang tobat dan menyukai orang-orang yang menyucikan diri.”</p>
+                    </div>
+                </div>
+
+                <div class="definition-box">
+                    <h3>Hadis</h3>
+                    <p>Rasulullah SAW bersabda:</p>
+                    <div class="quote-box">
+                        <p class="arabic-text">الطُّهُورُ شَطْرُ الْإِيمَانِ</p>
+                        <p><strong>Artinya:</strong> “Bersuci itu sebagian dari iman.”</p>
+                        <p class="source-text">(HR. Muslim)</p>
+                    </div>
+                </div>
+
+                <div class="definition-box">
+                    <h3>Kesimpulan</h3>
+                    <p>Thaharah penting karena ibadah tertentu tidak sah apabila seseorang masih berhadats atau terkena najis yang belum disucikan.</p>
+                </div>
+            </div>
+            <div class="circle-list">
+                <div class="circle-item" onclick="showInfo('Wudhu', 3)">🚿 Wudhu</div>
+                <div class="circle-item" onclick="showInfo('Mandi Besar', 3)">🛁 Mandi Besar</div>
+                <div class="circle-item" onclick="showInfo('Tayamum', 3)">🌫️ Tayamum</div>
+                <div class="circle-item" onclick="showInfo('Mensucikan Najis', 3)">🧼 Mensucikan Najis</div>
+            </div>
+            <div class="visual-grid">
+                <div class="visual-card">
+                    <div class="visual-icon">🚿</div>
+                    <h3>Wudhu</h3>
+                    <p>Bersuci dari hadats kecil dengan air.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🛁</div>
+                    <h3>Mandi Besar</h3>
+                    <p>Bersuci dari hadats besar.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🌫️</div>
+                    <h3>Tayamum</h3>
+                    <p>Pengganti wudhu atau mandi besar.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🧼</div>
+                    <h3>Mensucikan Najis</h3>
+                    <p>Membersihkan najis dari badan, pakaian, dan tempat.</p>
+                </div>
+            </div>
+            <div id="info3" class="info-box">
+                <h3>Klik Salah Satu Contoh Thaharah ☝️</h3>
+                <p>Penjelasan contoh thaharah akan muncul di sini.</p>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="nextSlide()">➡️ Lanjut Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card">
+            <h2>🚰 Alat-Alat Bersuci</h2>
+            <div class="cloud-box">
+                <p>Pembahasan thaharah dimulai dari alat-alat bersuci. Air menjadi alat utama, sedangkan benda padat tertentu dapat digunakan untuk bersuci pada keadaan tertentu.</p>
+            </div>
+            <div class="circle-list">
+                <div class="circle-item" onclick="showInfo('Air Untuk Bersuci', 4)">💧 Air</div>
+                <div class="circle-item" onclick="showInfo('Benda Padat', 4)">🪨 Benda Padat</div>
+                <div class="circle-item" onclick="showInfo('Debu Suci', 4)">🌫️ Debu Suci</div>
+            </div>
+            <div class="visual-grid">
+                <div class="visual-card">
+                    <div class="visual-icon">💧</div>
+                    <h3>Air Suci</h3>
+                    <p>Alat utama untuk wudhu, mandi besar, dan membersihkan najis.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🪨</div>
+                    <h3>Benda Padat</h3>
+                    <p>Dapat digunakan untuk istinja' jika memenuhi syarat.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🌫️</div>
+                    <h3>Debu Suci</h3>
+                    <p>Digunakan untuk tayamum ketika ada sebab yang membolehkan.</p>
+                </div>
+            </div>
+            <div id="info4" class="info-box">
+                <h3>Klik Salah Satu Alat Bersuci ☝️</h3>
+                <p>Penjelasan tentang alat bersuci akan muncul di sini.</p>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="nextSlide()">➡️ Lanjut Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card">
+            <h2>🧼 Najis dan Tata Cara Mensucikannya</h2>
+            <div class="cloud-box">
+                <p>Najis adalah segala jenis kotoran yang menjijikkan dan harus disucikan berdasarkan ketentuan fikih. Najis harus dibersihkan dari badan, pakaian, dan tempat ibadah karena dapat menghalangi sahnya ibadah tertentu.</p>
+                <p>Cara mensucikannya berbeda sesuai jenis najis: mukhaffafah, mutawassithah, dan mughaladhah.</p>
+            </div>
+            <div class="circle-list">
+                <div class="circle-item" onclick="showInfo('Najis Mukhaffafah', 5)">💦 Mukhaffafah</div>
+                <div class="circle-item" onclick="showInfo('Najis Mutawassithah', 5)">🧼 Mutawassithah</div>
+                <div class="circle-item" onclick="showInfo('Najis Mughaladhah', 5)">🪨 Mughaladhah</div>
+                <div class="circle-item" onclick="showInfo('Istinja', 5)">🚿 Istinja'</div>
+            </div>
+            <div class="visual-grid">
+                <div class="visual-card">
+                    <div class="visual-icon">💦</div>
+                    <h3>Mukhaffafah</h3>
+                    <p>Najis ringan, cukup dipercikkan air.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🧼</div>
+                    <h3>Mutawassithah</h3>
+                    <p>Najis sedang, dicuci sampai sifat najis hilang.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🪨</div>
+                    <h3>Mughaladhah</h3>
+                    <p>Najis berat, dibasuh tujuh kali salah satunya dengan tanah.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🚿</div>
+                    <h3>Istinja'</h3>
+                    <p>Membersihkan qubul atau dubur setelah buang air.</p>
+                </div>
+            </div>
+            <div id="info5" class="info-box">
+                <h3>Klik Materi Najis ☝️</h3>
+                <p>Penjelasan tentang najis dan cara mensucikannya akan muncul di sini.</p>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="nextSlide()">➡️ Lanjut Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card">
+            <h2>💧 Hadats Kecil dan Wudhu</h2>
+            <div class="cloud-box">
+                <p>Hadats kecil disucikan dengan wudhu. Jika tidak dapat menggunakan air, bersuci dapat dilakukan dengan tayamum sesuai ketentuan.</p>
+            </div>
+            <div class="circle-list">
+                <div class="circle-item" onclick="showInfo('Hadats Kecil', 6)">💧 Hadats Kecil</div>
+                <div class="circle-item" onclick="showInfo('Wudhu', 6)">🚿 Wudhu</div>
+                <div class="circle-item" onclick="showInfo('Tayamum', 6)">🌫️ Tayamum</div>
+                <div class="circle-item" onclick="showInfo('Pembatal Wudhu Tayamum', 6)">😴 Pembatal</div>
+            </div>
+            <div class="visual-grid">
+                <div class="visual-card">
+                    <div class="visual-icon">💧</div>
+                    <h3>Hadats Kecil</h3>
+                    <p>Disucikan dengan wudhu atau tayamum.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">👐</div>
+                    <h3>Anggota Wudhu</h3>
+                    <p>Wajah, tangan, kepala, dan kaki dibasuh atau diusap secara tertib.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🌫️</div>
+                    <h3>Tayamum</h3>
+                    <p>Pengganti wudhu ketika tidak ada air atau tidak dapat menggunakan air.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">😴</div>
+                    <h3>Pembatal</h3>
+                    <p>Berisi pembatal wudhu dan pembatal tayamum.</p>
+                </div>
+            </div>
+            <div id="info6" class="info-box">
+                <h3>Klik Materi Hadats Kecil ☝️</h3>
+                <p>Penjelasan tentang hadats kecil, wudhu, tayamum, dan pembatalnya akan muncul di sini.</p>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="nextSlide()">➡️ Lanjut Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card">
+            <h2>🛁 Hadats Besar dan Mandi Besar</h2>
+            <div class="cloud-box">
+                <p>Hadats besar disucikan dengan mandi besar. Jika seluruh anggota tubuh sudah terkena air disertai niat, seseorang kembali suci dari hadats besar.</p>
+            </div>
+            <div class="circle-list">
+                <div class="circle-item" onclick="showInfo('Hadats Besar', 7)">💧 Hadats Besar</div>
+                <div class="circle-item" onclick="showInfo('Mandi Besar', 7)">🛁 Mandi Besar</div>
+            </div>
+            <div class="visual-grid">
+                <div class="visual-card">
+                    <div class="visual-icon">💧</div>
+                    <h3>Hadats Besar</h3>
+                    <p>Keadaan tidak suci yang memerlukan mandi besar.</p>
+                </div>
+                <div class="visual-card">
+                    <div class="visual-icon">🛁</div>
+                    <h3>Mandi Besar</h3>
+                    <p>Niat dan mengguyur seluruh tubuh tanpa terkecuali.</p>
+                </div>
+            </div>
+            <div id="info7" class="info-box">
+                <h3>Klik Materi Hadats Besar ☝️</h3>
+                <p>Penjelasan tentang hadats besar dan mandi besar akan muncul di sini.</p>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="nextSlide()">➡️ Lanjut Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="slide">
+        <div class="card center">
+            <h1>📝 Kesimpulan dan Hikmah</h1>
+            <div class="cloud-box">
+                <p>Thaharah adalah bersuci dari najis dan hadats sesuai ketentuan fikih. Dengan bersuci, seorang muslim menjaga ibadahnya agar sah, membiasakan hidup bersih, menjadi pribadi yang sehat dan bermartabat, serta ikut menjaga lingkungan.</p>
+            </div>
+            <div class="objective-list">
+                <div class="objective-item">
+                    <div class="objective-icon">🕌</div>
+                    <div>
+                        <h3>Ibadah Menjadi Sah</h3>
+                        <p>Suci dari najis dan hadats menjadi syarat penting dalam ibadah seperti shalat.</p>
+                    </div>
+                </div>
+                <div class="objective-item">
+                    <div class="objective-icon">🩺</div>
+                    <div>
+                        <h3>Menjaga Kesehatan dan Martabat</h3>
+                        <p>Bersuci membiasakan peserta didik menjaga kebersihan badan, pakaian, dan tempat ibadah.</p>
+                    </div>
+                </div>
+                <div class="objective-item">
+                    <div class="objective-icon">🌱</div>
+                    <div>
+                        <h3>Peduli Lingkungan</h3>
+                        <p>Thaharah melatih kepedulian terhadap kebersihan rumah, madrasah, masjid, dan lingkungan sekitar.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="next-slide">
+                <div class="next-btn" onclick="prevSlide()">⬅️ Kembali</div>
+                <div class="next-btn" onclick="goToStart()">📝 Lanjut ke Kuis</div><div class="next-btn" onclick="startQuizAfterMaterial()">🚀 Mulai Kuis</div><div class="next-btn">🔄 Ulangi Materi</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll(".slide");
+
+        function showSlide(index) {
+            slides.forEach(slide => {
+                slide.classList.remove("active");
+            });
+            slides[index].classList.add("active");
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function nextSlide() {
+            if (currentSlide < slides.length - 1) {
+                currentSlide++;
+                showSlide(currentSlide);
+            }
+        }
+
+        function prevSlide() {
+            if (currentSlide > 0) {
+                currentSlide--;
+                showSlide(currentSlide);
+            }
+        }
+
+        function goToStart() {
+            currentSlide = 0;
+            showSlide(currentSlide);
+        }
+
+        function showInfo(title, slideNumber) {
+            function makeIllustration(icon, heading, caption, color) {
+                const svg = `
+                    <svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+                        <rect width="900" height="420" rx="34" fill="#f0fdf4"/>
+                        <rect x="28" y="28" width="844" height="364" rx="28" fill="${color}" opacity="0.18"/>
+                        <circle cx="205" cy="210" r="108" fill="${color}" opacity="0.28"/>
+                        <circle cx="205" cy="210" r="78" fill="#ffffff" opacity="0.88"/>
+                        <text x="205" y="242" font-size="88" text-anchor="middle" font-family="Arial, sans-serif">${icon}</text>
+                        <text x="360" y="170" font-size="44" font-weight="700" fill="#14532d" font-family="Arial, sans-serif">${heading}</text>
+                        <text x="360" y="224" font-size="25" fill="#166534" font-family="Arial, sans-serif">${caption}</text>
+                        <path d="M360 268 H760" stroke="${color}" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+                        <path d="M360 304 H660" stroke="${color}" stroke-width="10" stroke-linecap="round" opacity="0.38"/>
+                    </svg>
+                `;
+
+                return `<img class="material-img" alt="Ilustrasi ${heading}" src="data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}">`;
+            }
+
+            const data = {
+                "Tujuan1": `
+                    <h3>📖 Memahami Pengertian Thaharah</h3>
+                    <p>Siswa dapat menjelaskan thaharah sebagai bersuci dari najis dan hadats sesuai ketentuan fikih.</p>
+                `,
+                "Tujuan2": `
+                    <h3>⭐ Memahami Pentingnya Thaharah</h3>
+                    <p>Siswa mengetahui bahwa bersuci menjadi syarat bagi sahnya ibadah tertentu.</p>
+                `,
+                "Tujuan3": `
+                    <h3>🧼 Jenis Thaharah</h3>
+                    <ul>
+                        <li>Bersuci dari najis.</li>
+                        <li>Bersuci dari hadats.</li>
+                    </ul>
+                `,
+                "Tujuan4": `
+                    <h3>💦 Macam-Macam Najis</h3>
+                    <p>Siswa dapat membedakan najis mukhaffafah, mutawassithah, dan mughaladhah beserta cara mensucikannya.</p>
+                `,
+                "Tujuan5": `
+                    <h3>🚿 Jenis Air Bersuci</h3>
+                    <p>Siswa memahami air yang suci dan mensucikan sebagai alat utama untuk bersuci.</p>
+                `,
+                "Tujuan6": `
+                    <h3>🕌 Praktik Bersuci</h3>
+                    <ul>
+                        <li>Istinja'</li>
+                        <li>Wudhu</li>
+                        <li>Tayamum</li>
+                        <li>Mandi besar</li>
+                    </ul>
+                `,
+                "Tujuan7": `
+                    <h3>❌ Pembatal Thaharah</h3>
+                    <p>Siswa mengetahui perkara-perkara yang menyebabkan batalnya wudhu dan tayamum.</p>
+                `,
+                "Tujuan8": `
+                    <h3>🌱 Hidup Bersih</h3>
+                    <p>Siswa dapat membiasakan perilaku bersih dalam kehidupan sehari-hari.</p>
+                `,
+                "Menghilangkan Hadats": `
+                    <h3>💧 Hadats</h3>
+                    <p>Hadats adalah keadaan tidak suci pada diri seseorang yang menghalangi sahnya ibadah tertentu sampai ia bersuci.</p>
+                    <p>Dalam Fikih MTs, hadats dibagi menjadi dua:</p>
+                    <h3>Hadats Kecil</h3>
+                    <p>Hadats kecil disucikan dengan berwudhu atau tayamum.</p>
+                    <strong>Contoh:</strong>
+                    <ul>
+                        <li>Air kencing.</li>
+                        <li>Berak.</li>
+                        <li>Kentut.</li>
+                        <li>Madzi.</li>
+                    </ul>
+                    <h3>Hadats Besar</h3>
+                    <p>Hadats besar disucikan dengan mandi besar atau tayamum.</p>
+                    <strong>Contoh:</strong>
+                    <ul>
+                        <li>Keluarnya sperma karena mimpi atau sebab lain.</li>
+                        <li>Persetubuhan.</li>
+                        <li>Haid.</li>
+                        <li>Nifas.</li>
+                    </ul>
+                    <p>Tujuan bersuci dari hadats adalah agar seseorang dapat melaksanakan ibadah yang mensyaratkan keadaan suci.</p>
+                `,
+                "Air Untuk Bersuci": `
+                    <h3>💧 Air Untuk Bersuci</h3>
+                    ${makeIllustration("💧", "Air Untuk Bersuci", "Alat utama untuk wudhu, mandi besar, dan mensucikan najis", "#0ea5e9")}
+                    <p>Air merupakan alat utama untuk bersuci. Air yang dapat digunakan untuk bersuci adalah air yang suci dan mensucikan.</p>
+                    <strong>📌 Contoh air yang dapat digunakan untuk bersuci:</strong>
+                    <ul>
+                        <li>Air hujan.</li>
+                        <li>Air laut.</li>
+                        <li>Air sungai.</li>
+                        <li>Air sumur.</li>
+                        <li>Air mata air.</li>
+                        <li>Air salju atau es yang mencair.</li>
+                    </ul>
+                    <p>Air digunakan untuk wudhu, mandi besar, istinja', dan mensucikan najis.</p>
+                `,
+                "Benda Padat": `
+                    <h3>🪨 Benda Padat Untuk Bersuci</h3>
+                    ${makeIllustration("🪨", "Benda Padat", "Digunakan untuk istinja' jika memenuhi syarat", "#78716c")}
+                    <p>Selain air, benda padat tertentu dapat digunakan untuk bersuci, terutama dalam istinja' ketika tidak tersedia air.</p>
+                    <strong>📌 Syarat benda padat untuk bersuci:</strong>
+                    <ul>
+                        <li>Suci dan tidak terkena najis.</li>
+                        <li>Kering.</li>
+                        <li>Dapat membersihkan tempat keluarnya najis.</li>
+                        <li>Bukan benda yang dimuliakan, seperti makanan atau kertas bertuliskan ayat Al-Qur'an.</li>
+                    </ul>
+                    <p>Contohnya batu, tisu, daun kering, atau benda lain yang suci dan dapat membersihkan.</p>
+                `,
+                "Debu Suci": `
+                    <h3>🌫️ Debu Suci</h3>
+                    ${makeIllustration("🌫️", "Debu Suci", "Debu atau tanah suci untuk tayamum", "#a16207")}
+                    <p>Debu suci adalah debu atau tanah yang bersih, tidak terkena najis, dan dapat digunakan untuk tayamum.</p>
+                    <strong>📌 Fungsi debu suci:</strong>
+                    <ul>
+                        <li>Menjadi alat bersuci ketika tidak ada air.</li>
+                        <li>Menjadi pengganti wudhu dalam keadaan tertentu.</li>
+                        <li>Menjadi pengganti mandi besar ketika seseorang tidak dapat menggunakan air.</li>
+                    </ul>
+                    <p>Debu suci digunakan dengan cara mengusap wajah dan kedua tangan sesuai tata cara tayamum.</p>
+                `,
+                "Mensucikan Najis": `
+                    <h3>🧼 Mensucikan Najis</h3>
+                    ${makeIllustration("🧼", "Mensucikan Najis", "Membersihkan badan, pakaian, dan tempat ibadah", "#16a34a")}
+                    <p>Mensucikan najis berarti menghilangkan najis dari badan, pakaian, tempat shalat, atau benda yang digunakan untuk ibadah sesuai ketentuan fikih.</p>
+                    <strong>📌 Macam-macam najis dan cara mensucikannya:</strong>
+                    <ul>
+                        <li><strong>Najis mukhaffafah:</strong> contohnya air kencing bayi laki-laki yang belum makan apa-apa kecuali ASI. Cara mensucikannya cukup dipercikkan air pada bagian yang terkena najis.</li>
+                        <li><strong>Najis mutawassithah:</strong> contohnya darah, nanah, muntah, bangkai, serta kotoran manusia atau hewan. Cara mensucikannya dicuci dengan air sampai hilang warna, bau, dan rasanya.</li>
+                        <li><strong>Najis mughaladhah:</strong> contohnya najis yang berasal dari anjing dan babi. Cara mensucikannya dibasuh tujuh kali, salah satunya menggunakan tanah.</li>
+                    </ul>
+                    <strong>📌 Langkah umum mensucikan najis:</strong>
+                    <ul>
+                        <li>Mengetahui bagian yang terkena najis.</li>
+                        <li>Menghilangkan benda najis jika masih tampak.</li>
+                        <li>Membasuh dengan air suci dan menyucikan.</li>
+                        <li>Memastikan bekas warna, bau, dan rasa najis telah hilang semampunya.</li>
+                    </ul>
+                    <p><strong>Catatan:</strong> Najis yang terlihat wujudnya disebut najis 'ainiyah, sedangkan najis yang wujudnya sudah tidak tampak tetapi hukumnya masih ada disebut najis hukmiyah.</p>
+                `,
+                "Membersihkan Najis": `
+                    <h3>🧼 Mensucikan Najis</h3>
+                    <p>Najis adalah segala jenis kotoran yang menjijikkan dan harus disucikan berdasarkan ketentuan fikih agar ibadah tertentu dapat diterima.</p>
+                `,
+                "Istinja": `
+                    <h3>🚿 Istinja'</h3>
+                    ${makeIllustration("🚿", "Istinja'", "Membersihkan qubul atau dubur setelah buang air", "#0f766e")}
+                    <p>Istinja' adalah membersihkan qubul atau dubur setelah buang air kecil atau buang air besar.</p>
+                    <strong>📌 Alat istinja':</strong>
+                    <ul>
+                        <li>Air yang suci dan mensucikan.</li>
+                        <li>Benda padat yang suci, kering, dan dapat membersihkan.</li>
+                    </ul>
+                    <strong>📌 Adab istinja':</strong>
+                    <ul>
+                        <li>Tidak menghadap atau membelakangi kiblat di tempat terbuka.</li>
+                        <li>Menggunakan tangan kiri ketika membersihkan najis.</li>
+                        <li>Membersihkan sampai najis hilang.</li>
+                        <li>Menjaga kebersihan tempat buang air.</li>
+                    </ul>
+                `,
+                "Mensucikan Diri": `
+                    <h3>✨ Mensucikan Diri</h3>
+                    <p>Mensucikan diri berarti menjaga kebersihan lahir dan batin.</p>
+                `,
+                "Tayamum": `
+                    <h3>🌫️ Tayamum</h3>
+                    ${makeIllustration("🌫️", "Tayamum", "Mengusap wajah dan kedua tangan dengan debu suci", "#a16207")}
+                    <p>Secara bahasa, tayamum adalah berniat melakukan sesuatu. Menurut istilah, tayamum adalah pelaksanaan mengusap debu ke wajah dan kedua tangan dengan syarat-syarat tertentu sebagai ganti berwudhu dan mandi besar.</p>
+                    <div class="quote-box">
+                        <p class="source-text">Dalil: QS. Al-Ma'idah: 6</p>
+                        <p class="arabic-text">فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُمْ مِنْهُ</p>
+                        <p>Ayat ini menjelaskan bahwa ketika tidak memperoleh air, seorang muslim dapat bertayamum dengan debu yang baik dan suci, lalu mengusap wajah dan tangan.</p>
+                    </div>
+                    <strong>📌 Sebab-sebab diperbolehkan tayamum:</strong>
+                    <ul>
+                        <li>Kelangkaan air, baik secara kasat mata maupun secara syara'.</li>
+                        <li>Jauhnya air yang tersedia.</li>
+                        <li>Sulit menggunakan air, baik secara kasat mata maupun secara syara'.</li>
+                    </ul>
+                    <strong>📌 Ketentuan khusus tayamum:</strong>
+                    <ul>
+                        <li>Dilakukan setelah masuk waktu shalat.</li>
+                        <li>Tanah yang digunakan harus murni, suci, bersih, lembut, kering, dan berdebu.</li>
+                        <li>Tayamum hanya sebagai pengganti wudhu dan mandi besar, bukan pengganti menghilangkan najis.</li>
+                        <li>Sebelum tayamum, najis yang ada harus disucikan terlebih dahulu.</li>
+                    </ul>
+                    <strong>📌 Rukun tayamum:</strong>
+                    <ul>
+                        <li>Niat dalam hati.</li>
+                        <li>Mengusap wajah.</li>
+                        <li>Mengusap kedua tangan.</li>
+                        <li>Berurutan.</li>
+                    </ul>
+                    <strong>📌 Perkara yang membatalkan tayamum:</strong>
+                    <ul>
+                        <li>Semua hal yang membatalkan wudhu.</li>
+                        <li>Menemukan air sebelum shalat dilaksanakan apabila tayamum dilakukan karena kelangkaan air.</li>
+                        <li>Hilangnya alasan yang membolehkan tayamum.</li>
+                    </ul>
+                `,
+                "Wudhu": `
+                    <h3>🚿 Wudhu</h3>
+                    ${makeIllustration("🚿", "Wudhu", "Membasuh anggota tertentu untuk bersuci dari hadats kecil", "#0ea5e9")}
+                    <p>Wudhu adalah salah satu cara bersuci dari hadats kecil dengan menggunakan air yang suci dan mensucikan.</p>
+                    <div class="quote-box">
+                        <p class="source-text">Dalil: QS. Al-Ma'idah: 6</p>
+                        <p class="arabic-text">فَاغْسِلُوا وُجُوهَكُمْ وَأَيْدِيَكُمْ إِلَى الْمَرَافِقِ وَامْسَحُوا بِرُءُوسِكُمْ وَأَرْجُلَكُمْ إِلَى الْكَعْبَيْنِ</p>
+                        <p>Ayat ini memerintahkan orang beriman ketika hendak shalat untuk membasuh wajah, kedua tangan sampai siku, mengusap kepala, dan membasuh kaki sampai mata kaki.</p>
+                    </div>
+                    <strong>📌 Syarat wudhu:</strong>
+                    <ul>
+                        <li>Beragama Islam.</li>
+                        <li>Mumayiz atau sudah dapat membedakan baik dan buruk.</li>
+                        <li>Memakai air yang suci dan mensucikan.</li>
+                        <li>Tidak ada sesuatu yang menghalangi sampainya air ke kulit.</li>
+                        <li>Tidak berhadats besar.</li>
+                    </ul>
+                    <strong>📌 Rukun wudhu:</strong>
+                    <ul>
+                        <li>Niat.</li>
+                        <li>Membasuh wajah.</li>
+                        <li>Membasuh kedua tangan sampai siku.</li>
+                        <li>Mengusap sebagian kepala.</li>
+                        <li>Membasuh kaki sampai mata kaki.</li>
+                        <li>Tertib.</li>
+                    </ul>
+                    <strong>📌 Sunnah wudhu:</strong>
+                    <ul>
+                        <li>Membaca basmalah.</li>
+                        <li>Membasuh kedua telapak tangan.</li>
+                        <li>Berkumur-kumur.</li>
+                        <li>Membersihkan hidung.</li>
+                        <li>Mendahulukan anggota tubuh bagian kanan.</li>
+                        <li>Mengulang basuhan tiga kali.</li>
+                    </ul>
+                `,
+                "Hadats Kecil": `
+                    <h3>💧 Hadats Kecil</h3>
+                    ${makeIllustration("💧", "Hadats Kecil", "Keadaan tidak suci yang disucikan dengan wudhu", "#38bdf8")}
+                    <p>Hadats kecil adalah keadaan tidak suci yang dapat disucikan dengan wudhu. Jika tidak ada air atau tidak dapat menggunakan air, hadats kecil dapat disucikan dengan tayamum.</p>
+                    <strong>📌 Contoh penyebab hadats kecil:</strong>
+                    <ul>
+                        <li>Buang air kecil.</li>
+                        <li>Buang air besar.</li>
+                        <li>Kentut.</li>
+                        <li>Tidur nyenyak.</li>
+                    </ul>
+                `,
+                "Najis": `
+                    <h3>🐷 Tentang Najis</h3>
+                    ${makeIllustration("🧼", "Najis", "Kotoran yang harus disucikan sebelum ibadah tertentu", "#16a34a")}
+                    <p>Najis adalah segala jenis kotoran yang menjijikkan dan harus disucikan berdasarkan ketentuan fikih agar ibadah tertentu dapat diterima.</p>
+                `,
+                "Najis Mukhaffafah": `
+                    <h3>💦 Najis Mukhaffafah</h3>
+                    ${makeIllustration("💦", "Najis Mukhaffafah", "Najis ringan yang cukup dipercikkan air", "#38bdf8")}
+                    <p>Najis mukhaffafah adalah najis ringan. Contohnya air kencing bayi laki-laki yang belum makan apa-apa kecuali ASI. Cara mensucikannya cukup dipercikkan air pada bagian yang terkena najis.</p>
+                `,
+                "Najis Mutawassithah": `
+                    <h3>🧼 Najis Mutawassithah</h3>
+                    ${makeIllustration("🧼", "Najis Mutawassithah", "Najis sedang yang dicuci sampai sifat najis hilang", "#16a34a")}
+                    <p>Najis mutawassithah adalah najis sedang. Cara mensucikannya dilakukan dengan menghilangkan sifat-sifat najis, yaitu warna, rasa, dan bau.</p>
+                `,
+                "Najis Mughaladhah": `
+                    <h3>🪨 Najis Mughaladhah</h3>
+                    ${makeIllustration("🪨", "Najis Mughaladhah", "Najis berat yang dibasuh tujuh kali", "#78716c")}
+                    <p>Najis mughaladhah adalah najis berat. Contohnya najis yang berasal dari anjing dan babi. Cara mensucikannya dibasuh tujuh kali dan salah satunya menggunakan tanah.</p>
+                `,
+                "Mandi Besar": `
+                    <h3>🛁 Mandi Besar</h3>
+                    ${makeIllustration("🛁", "Mandi Besar", "Niat dan mengguyur seluruh tubuh", "#0f766e")}
+                    <p>Mandi besar adalah cara bersuci dari hadats besar dengan niat dan mengguyur seluruh anggota tubuh tanpa terkecuali.</p>
+                    <div class="quote-box">
+                        <p class="source-text">Dalil: QS. Al-Ma'idah: 6</p>
+                        <p class="arabic-text">وَإِنْ كُنْتُمْ جُنُبًا فَاطَّهَّرُوا</p>
+                        <p>Dalam ayat ini Allah memerintahkan orang yang dalam keadaan junub untuk bersuci sebelum melaksanakan ibadah yang mensyaratkan suci.</p>
+                    </div>
+                    <strong>📌 Sebab melakukan mandi besar:</strong>
+                    <ul>
+                        <li>Junub.</li>
+                        <li>Keluarnya sperma.</li>
+                        <li>Persetubuhan.</li>
+                        <li>Berhentinya darah haid.</li>
+                        <li>Berhentinya darah nifas.</li>
+                    </ul>
+                    <strong>📌 Rukun mandi besar:</strong>
+                    <ul>
+                        <li>Niat melakukan mandi besar bersamaan dengan saat air pertama kali disiramkan ke tubuh.</li>
+                        <li>Mengguyur seluruh anggota tubuh termasuk lipatan-lipatan badan.</li>
+                    </ul>
+                    <p><strong>Catatan:</strong> Jika ada bagian tubuh yang belum terkena air, mandi besar belum dianggap sah dan orang tersebut masih berhadats.</p>
+                `,
+                "Hadats Besar": `
+                    <h3>💧 Hadats Besar</h3>
+                    ${makeIllustration("💧", "Hadats Besar", "Keadaan tidak suci yang disucikan dengan mandi besar", "#0f766e")}
+                    <p>Hadats besar adalah keadaan tidak suci yang harus disucikan dengan mandi besar. Jika tidak ada air atau tidak dapat menggunakan air, dapat diganti dengan tayamum sesuai ketentuan.</p>
+                    <strong>📌 Contoh penyebab hadats besar:</strong>
+                    <ul>
+                        <li>Junub.</li>
+                        <li>Keluar mani.</li>
+                        <li>Haid.</li>
+                        <li>Nifas.</li>
+                    </ul>
+                `,
+                "Batal Wudhu": `
+                    <h3>😴 Pembatal Wudhu dan Tayamum</h3>
+                    ${makeIllustration("😴", "Pembatal", "Perkara yang membatalkan wudhu dan tayamum", "#64748b")}
+                    <strong>📌 Pembatal wudhu:</strong>
+                    <ul>
+                        <li>Keluar sesuatu dari salah satu jalan, yaitu qubul atau dubur.</li>
+                        <li>Hilang akal karena tidur, gila, pingsan, atau mabuk.</li>
+                        <li>Bersentuhan kulit laki-laki dan perempuan yang bukan mahram menurut ketentuan fikih.</li>
+                    </ul>
+                    <strong>📌 Pembatal tayamum:</strong>
+                    <ul>
+                        <li>Semua perkara yang membatalkan wudhu.</li>
+                        <li>Menemukan air sebelum shalat dilaksanakan apabila tayamum dilakukan karena tidak ada air.</li>
+                        <li>Hilangnya uzur atau alasan yang membolehkan tayamum.</li>
+                    </ul>
+                `,
+                "Pembatal Wudhu Tayamum": `
+                    <h3>😴 Pembatal Wudhu dan Tayamum</h3>
+                    ${makeIllustration("😴", "Pembatal", "Perkara yang membatalkan wudhu dan tayamum", "#64748b")}
+                    <strong>📌 Pembatal wudhu:</strong>
+                    <ul>
+                        <li>Keluar sesuatu dari salah satu jalan, yaitu qubul atau dubur.</li>
+                        <li>Hilang akal karena tidur, gila, pingsan, atau mabuk.</li>
+                        <li>Bersentuhan kulit laki-laki dan perempuan yang bukan mahram menurut ketentuan fikih.</li>
+                    </ul>
+                    <strong>📌 Pembatal tayamum:</strong>
+                    <ul>
+                        <li>Semua perkara yang membatalkan wudhu.</li>
+                        <li>Menemukan air sebelum shalat dilaksanakan apabila tayamum dilakukan karena tidak ada air.</li>
+                        <li>Hilangnya uzur atau alasan yang membolehkan tayamum.</li>
+                    </ul>
+                `,
+                "Syarat Sah Shalat": `
+                    <h3>🕌 Syarat Sah Shalat</h3>
+                    <p>Salah satu syarat sah shalat adalah suci dari hadats besar, hadats kecil, dan najis pada badan, pakaian, serta tempat shalat.</p>
+                `,
+                "Menjadi Sehat Bermartabat": `
+                    <h3>🩺 Menjadi Muslim yang Sehat dan Bermartabat</h3>
+                    <p>Bersuci membiasakan seorang muslim menjaga fitrah untuk hidup bersih dan menjauhi perkara yang kotor atau menjijikkan.</p>
+                `,
+                "Menjaga Lingkungan": `
+                    <h3>🌱 Menjaga Lingkungan</h3>
+                    <p>Bersuci mendorong peserta didik menjaga kebersihan badan, pakaian, tempat ibadah, dan lingkungan sekitar.</p>
+                `,
+                "Menjaga Kesehatan": `
+                    <h3>🩺 Menjaga Kesehatan</h3>
+                    <p>Bersuci membiasakan hidup bersih sehingga badan, pakaian, dan tempat ibadah terjaga dari najis dan kotoran.</p>
+                `,
+                "Dicintai Allah": `
+                    <h3>❤️ Dicintai Allah</h3>
+                    <p>Allah mencintai hamba-Nya yang bertaubat dan mensucikan diri.</p>
+                `
+            };
+
+            const box = document.getElementById("info" + slideNumber);
+            box.innerHTML = data[title] || `<h3>${title}</h3><p>Penjelasan belum tersedia.</p>`;
+        }
+    </script>
+
+<div id="quiz-section" style="display:none; padding:20px; background:#f0fdf4;">
+
+
+    <div class="quiz-container">
+        <div id="registration-screen">
+            <h1>📝 Jawablah soal-soal berikut</h1>
+            <h2>Materi Fikih Thaharah (MTs)</h2>
+            <div id="reg-form-container">
+                <div class="form-group">
+                    <label for="student-name">Nama Lengkap Siswa:</label>
+                    <input type="text" id="student-name" placeholder="Masukkan nama lengkapmu...">
+                </div>
+                <div class="form-group">
+                    <label for="student-class">Kelas / Tingkat:</label>
+                    <select id="student-class">
+                        <option value="" selected>-- Pilih Kelasmu Di Sini --</option>
+                        <optgroup label="Kelas VII (Tujuh)">
+                            <option value="VII - A">VII - A</option>
+                            <option value="VII - B">VII - B</option>
+                            <option value="VII - C">VII - C</option>
+                            <option value="VII - D">VII - D</option>
+                        </optgroup>
+                        <optgroup label="Kelas VIII (Delapan)">
+                            <option value="VIII - A">VIII - A</option>
+                            <option value="VIII - B">VIII - B</option>
+                            <option value="VIII - C">VIII - C</option>
+                            <option value="VIII - D">VIII - D</option>
+                        </optgroup>
+                        <optgroup label="Kelas IX (Sembilan)">
+                            <option value="IX - A">IX - A</option>
+                            <option value="IX - B">IX - B</option>
+                            <option value="IX - C">IX - C</option>
+                            <option value="IX - D">IX - D</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <button type="button" class="start-btn" onclick="validateAndStart()">🚀 Mulai Kuis Interaktif</button>
+            </div>
+        </div>
+
+        <div id="quiz-screen" class="hide">
+            <h1 id="quiz-title">✏️ Evaluasi Thaharah</h1>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            
+            <div class="question-box">
+                <div class="question-text" id="question-text">Memuat pertanyaan...</div>
+                <div class="options-list" id="options-list">
+                    </div>
+            </div>
+
+            <div class="footer">
+                <span class="score-badge" id="question-counter">Soal 1 dari 20</span>
+                <button class="next-btn" id="next-btn" onclick="loadNextQuestion()" disabled>Lanjut ➡️</button>
+            </div>
+        </div>
+
+        <div id="result-screen" class="hide">
+            <h1>🎉 Hasil Akhir Kuis!</h1>
+            <div class="result-box">
+                <div class="student-info-badge" id="display-student-info">Nama: - | Kelas: -</div>
+                <p>Selamat telah menyelesaikan seluruh rangkaian kuis interaktif.</p>
+                <div class="result-score" id="final-score">0</div>
+                <p id="result-message" style="font-size: 18px; font-weight: bold; margin-bottom: 25px;"></p>
+                <button class="restart-btn" onclick="restartQuiz()">🔄 Ulangi Kuis</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const quizData = [
+            {
+                q: "Secara istilah fikih, apa yang dimaksud dengan thaharah?",
+                a: ["Membersihkan lingkungan madrasah", "Bersuci dari najis dan hadats sesuai aturan syariat", "Memakai pakaian baru saat shalat", "Berwudhu setiap kali masuk masjid"],
+                correct: 1
+            },
+            {
+                q: "Potongan ayat 'إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ' (QS. Al-Baqarah: 222) menjelaskan bahwa Allah menyukai...",
+                a: ["Orang yang rajin bersedekah", "Orang yang puasa dan shalat malam", "Orang yang bertobat dan menyucikan diri", "Orang yang menuntut ilmu fikih"],
+                correct: 2
+            },
+            {
+                q: "Menurut hadis riwayat Muslim, bersuci merupakan bagian dari...",
+                a: ["Iman", "Islam", "Ihsan", "Taqwa"],
+                correct: 0
+            },
+            {
+                q: "Manakah di bawah ini yang merupakan alat bersuci yang paling utama?",
+                a: ["Batu kering", "Debu murni", "Tisu basah", "Air yang suci dan mensucikan"],
+                correct: 3
+            },
+            {
+                q: "Air yang bersumber dari alam dan belum digunakan untuk bersuci disebut air yang suci dan mensucikan. Contohnya adalah...",
+                a: ["Air kelapa", "Air kopi", "Air sumur", "Air teh manis"],
+                correct: 2
+            },
+            {
+                q: "Benda padat dapat digunakan untuk istinja' (membersihkan sisa buang air) dengan syarat berikut, kecuali...",
+                a: ["Benda tersebut licin seperti kaca", "Suci dan tidak terkena najis", "Kering dan dapat membersihkan", "Bukan makanan atau kertas bertuliskan ayat Al-Qur'an"],
+                correct: 0
+            },
+            {
+                q: "Debu suci digunakan sebagai alat bersuci untuk menggantikan wudhu atau mandi besar melalui tata cara...",
+                a: ["Istinja'", "Tayamum", "Mandi wajib", "Berhias diri"],
+                correct: 1
+            },
+            {
+                q: "Segala jenis kotoran yang menjijikkan dan wajib disucikan dari badan, pakaian, dan tempat ibadah disebut...",
+                a: ["Hadats", "Kotoran biasa", "Najis", "Makruh"],
+                correct: 2
+            },
+            {
+                q: "Air kencing bayi laki-laki yang belum makan apa pun kecuali ASI termasuk dalam kategori najis...",
+                a: ["Mutawassithah", "Mughaladhah", "Hukmiyah", "Mukhaffafah"],
+                correct: 3
+            },
+            {
+                q: "Bagaimana cara mensucikan najis mukhaffafah?",
+                a: ["Dicuci sampai hilang rasa, bau, dan warnanya", "Cukup dipercikkan air pada bagian yang terkena najis", "Dibasuh tujuh kali dengan air", "Diusap dengan debu kering"],
+                correct: 1
+            },
+            {
+                q: "Darah, nanah, muntah, dan kotoran hewan merupakan contoh dari najis...",
+                a: ["Mukhaffafah", "Mutawassithah", "Mughaladhah", "Ainiyah"],
+                correct: 1
+            },
+            {
+                q: "Najis berat (mughaladhah) yang berasal dari anjing atau babi wajib disucikan dengan cara dibasuh sebanyak...",
+                a: ["3 kali salah satunya dengan sabun", "5 kali salah satunya dengan air murni", "7 kali salah satunya dengan tanah/debu", "1 kali sampai bersih"],
+                correct: 2
+            },
+            {
+                q: "Najis yang wujud fisik/wujudnya sudah tidak tampak, namun secara hukum fikih status najisnya masih ada disebut najis...",
+                a: ['Ainiyah', 'Hukmiyah', 'Mukhaffafah', 'Mughaladhah'],
+                correct: 1
+            },
+            {
+                q: "Membersihkan qubul (kemaluan depan) atau dubur (kemaluan belakang) setelah buang air disebut...",
+                a: ["Wudhu", "Mandi Janabat", "Istinja'", "Tayamum"],
+                correct: 2
+            },
+            {
+                q: "Keadaan tidak suci pada diri seorang muslim yang dapat membatalkan wudhu dinamakan...",
+                a: ["Najis Mutawassithah", "Hadats Kecil", "Hadats Besar", "Najis 'Ainiyah"],
+                correct: 1
+            },
+            {
+                q: "Manakah di bawah ini yang merupakan salah satu fardhu (rukun) wudhu?",
+                a: ["Berkumur-kumur", "Membaca Basmalah", "Membasuh wajah", "Mendahulukan anggota kanan"],
+                correct: 2
+            },
+            {
+                q: "Sebab seseorang diharuskan melakukan mandi besar (mandi wajib) adalah karena mengalami...",
+                a: ["Buang air besar", "Tidur nyenyak posisi berbaring", "Hadats besar seperti haid, nifas, atau junub", "Mengeluarkan kentut"],
+                correct: 2
+            },
+            {
+                q: "Rukun utama dalam tayamum adalah mengusap debu suci ke bagian...",
+                a: ["Wajah dan kedua tangan sampai siku", "Kepala dan kaki", "Telinga dan hidung", "Seluruh anggota badan"],
+                correct: 0
+            },
+            {
+                q: "Berikut ini adalah perkara yang membatalkan wudhu sekaligus membatalkan tayamum, yaitu...",
+                a: ["Melihat air sebelum shalat dimulai", "Hilangnya uzur sakit", "Keluar sesuatu dari qubul atau dubur", "Makan makanan yang dimasak api"],
+                correct: 2
+            },
+            {
+                q: "Apa hikmah utama dari disyariatkannya thaharah dalam kehidupan sehari-hari?",
+                a: ["Agar mendapat pujian dari guru dan teman", "Agar ibadah shalat menjadi sah dan membiasakan hidup sehat bersih", "Agar menghemat penggunaan air bersih", "Agar waktu shalat menjadi lebih lama"],
+                correct: 1
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let savedName = "";
+        let savedClass = "";
+
+        const registrationScreenEl = document.getElementById("registration-screen");
+        const quizScreenEl = document.getElementById("quiz-screen");
+        const resultScreenEl = document.getElementById("result-screen");
+        
+        const questionTextEl = document.getElementById("question-text");
+        const optionsListEl = document.getElementById("options-list");
+        const questionCounterEl = document.getElementById("question-counter");
+        const progressBarEl = document.getElementById("progress-bar");
+        const nextBtnEl = document.getElementById("next-btn");
+        
+        const finalScoreEl = document.getElementById("final-score");
+        const resultMessageEl = document.getElementById("result-message");
+        const displayStudentInfoEl = document.getElementById("display-student-info");
+
+        // FUNGSI BARU UNTUK VALIDASI AGAR DIJAMIN BISA MASUK KE SOAL
+        function validateAndStart() {
+            const nameInput = document.getElementById("student-name").value.trim();
+            const classSelect = document.getElementById("student-class").value;
+
+            if (nameInput === "") {
+                alert("Harap isi Nama Lengkap terlebih dahulu!");
+                return;
+            }
+            if (classSelect === "") {
+                alert("Harap pilih Kelas terlebih dahulu!");
+                return;
+            }
+
+            // Simpan data
+            savedName = nameInput;
+            savedClass = classSelect;
+
+            // Alihkan halaman
+            registrationScreenEl.classList.add("hide");
+            quizScreenEl.classList.remove("hide");
+            
+            // Mulai tampilkan soal nomor 1
+            currentQuestionIndex = 0;
+            score = 0;
+            showQuestion();
+        }
+
+        function showQuestion() {
+            nextBtnEl.disabled = true;
+            const currentQuestion = quizData[currentQuestionIndex];
+            
+            questionTextEl.innerText = `${currentQuestionIndex + 1}. ${currentQuestion.q}`;
+            questionCounterEl.innerText = `Soal ${currentQuestionIndex + 1} dari ${quizData.length}`;
+            
+            const progressPercentage = (currentQuestionIndex / quizData.length) * 100;
+            progressBarEl.style.width = `${progressPercentage}%`;
+
+            optionsListEl.innerHTML = "";
+            currentQuestion.a.forEach((option, index) => {
+                const button = document.createElement("button");
+                button.classList.add("option-btn");
+                button.innerText = option;
+                button.onclick = () => selectOption(index, button);
+                optionsListEl.appendChild(button);
+            });
+        }
+
+        function selectOption(selectedIndex, selectedButton) {
+            const currentQuestion = quizData[currentQuestionIndex];
+            const allButtons = optionsListEl.querySelectorAll(".option-btn");
+
+            allButtons.forEach(btn => btn.disabled = true);
+
+            if (selectedIndex === currentQuestion.correct) {
+                selectedButton.classList.add("correct");
+                score += 5; 
+            } else {
+                selectedButton.classList.add("wrong");
+                allButtons[currentQuestion.correct].classList.add("correct");
+            }
+
+            nextBtnEl.disabled = false;
+        }
+
+        function loadNextQuestion() {
+            currentQuestionIndex++;
+            if (currentQuestionIndex < quizData.length) {
+                showQuestion();
+            } else {
+                showResult();
+            }
+        }
+
+        function showResult() {
+            progressBarEl.style.width = "100%";
+            quizScreenEl.classList.add("hide");
+            resultScreenEl.classList.remove("hide");
+            
+            displayStudentInfoEl.innerText = `Nama: ${savedName} | Kelas: ${savedClass}`;
+            finalScoreEl.innerText = score;
+            
+            if (score >= 80) {
+                resultMessageEl.innerText = `Luar biasa, ${savedName}! Kamu sudah memahami materi Fikih Thaharah dengan sangat baik. ✨`;
+                resultMessageEl.style.color = "#16a34a";
+            } else if (score >= 60) {
+                resultMessageEl.innerText = `Bagus, ${savedName}! Kamu cukup memahami materi, coba ulas kembali beberapa poin agar lebih mantap. 👍`;
+                resultMessageEl.style.color = "#ca8a04";
+            } else {
+                resultMessageEl.innerText = `Tetap semangat, ${savedName}. Yuk, baca lagi materi interaktif Thaharah lalu coba kuisnya lagi! 📚`;
+                resultMessageEl.style.color = "#dc2626";
+            }
+        }
+
+        function restartQuiz() {
+            document.getElementById("student-name").value = "";
+            document.getElementById("student-class").value = "";
+            resultScreenEl.classList.add("hide");
+            registrationScreenEl.classList.remove("hide");
+        }
+    </script>
+
+</div>
+
+<script>
+function startQuizAfterMaterial(){
+   document.querySelectorAll('.slide').forEach(s=>s.style.display='none');
+   document.getElementById('quiz-section').style.display='block';
+   window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
